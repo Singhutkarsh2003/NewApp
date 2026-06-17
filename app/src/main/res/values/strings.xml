@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">NewsApp</string>
+    <string name="article_thumbnail">Article thumbnail</string>
+    <string name="unable_to_load_article">Unable to load article. Please check the link or your internet connection.</string>
+</resources>
